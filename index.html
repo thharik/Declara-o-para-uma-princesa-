@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#160f18" />
+  <title>Uma coisa que eu precisava te dizer...</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient ambient-1"></div>
+  <div class="ambient ambient-2"></div>
+  <div class="noise"></div>
+
+  <main class="app">
+    <div class="progress" aria-label="Progresso da declaração">
+      <span class="progress-bar" id="progressBar"></span>
+    </div>
+
+    <section class="screen active" data-step="1">
+      <div class="card hero-card">
+        <p class="eyebrow">para uma pessoa especial</p>
+        <h1>Eu precisava te contar uma coisa.</h1>
+        <p class="lead">
+          Pensei em escrever uma mensagem comum... mas algumas coisas merecem um pouco mais de cuidado.
+        </p>
+
+        <div class="pulse-heart" aria-hidden="true">♥</div>
+
+        <button class="btn primary" data-next>
+          Quero saber
+          <span>→</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="screen" data-step="2">
+      <div class="card">
+        <p class="eyebrow">sem eu perceber...</p>
+        <h2>Você começou a fazer parte dos meus pensamentos.</h2>
+        <div class="quote-stack">
+          <p>Tem gente que chega fazendo barulho.</p>
+          <p>Outras pessoas chegam devagar.</p>
+          <p>E, quando a gente percebe, já deixaram os nossos dias mais bonitos.</p>
+        </div>
+
+        <button class="btn primary" data-next>
+          Continua
+          <span>→</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="screen" data-step="3">
+      <div class="card">
+        <p class="eyebrow">e foi acontecendo...</p>
+        <h2>Comecei a notar detalhes.</h2>
+
+        <div class="detail-grid">
+          <button class="detail-card" type="button">
+            <span class="detail-icon">01</span>
+            <strong>Seu jeito</strong>
+            <small>Tem algo em você que me prende a atenção sem esforço.</small>
+          </button>
+
+          <button class="detail-card" type="button">
+            <span class="detail-icon">02</span>
+            <strong>Seu sorriso</strong>
+            <small>É uma daquelas coisas simples que conseguem mudar meu dia.</small>
+          </button>
+
+          <button class="detail-card" type="button">
+            <span class="detail-icon">03</span>
+            <strong>Sua presença</strong>
+            <small>Até quando não acontece nada demais, estar perto de você já parece especial.</small>
+          </button>
+        </div>
+
+        <p class="hint">toque nos cartões e depois continue</p>
+
+        <button class="btn primary" data-next>
+          Tem mais
+          <span>→</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="screen" data-step="4">
+      <div class="card">
+        <p class="eyebrow">a verdade é que...</p>
+        <h2>Em algum momento, você deixou de ser só “mais alguém”.</h2>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <span>01</span>
+            <div>
+              <strong>Primeiro</strong>
+              <p>Eu só gostava de conversar com você.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span>02</span>
+            <div>
+              <strong>Depois</strong>
+              <p>Comecei a esperar pelos momentos em que a gente se encontrava ou conversava.</p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span>03</span>
+            <div>
+              <strong>Até que...</strong>
+              <p>Eu percebi que estava sentindo algo que não queria fingir que não existia.</p>
+            </div>
+          </div>
+        </div>
+
+        <button class="btn primary" data-next>
+          Me conta
+          <span>→</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="screen" data-step="5">
+      <div class="card declaration-card">
+        <p class="eyebrow">então aqui vai...</p>
+
+        <div class="reveal-wrap">
+          <p class="small-reveal">Eu gosto de estar perto de você.</p>
+          <p class="small-reveal">Gosto de conversar com você.</p>
+          <p class="small-reveal">Gosto do que sinto quando você está por perto.</p>
+        </div>
+
+        <button class="btn secondary" id="revealBtn">
+          Revelar o que eu queria dizer
+        </button>
+
+        <div class="final-declaration" id="finalDeclaration" aria-hidden="true">
+          <span class="mini-heart">♥</span>
+          <h2>Eu gosto de você.</h2>
+          <p>
+            Mais do que eu planejava, mais do que eu esperava e de um jeito que eu achei que você merecia saber.
+          </p>
+        </div>
+
+        <button class="btn primary hidden" id="goFinal">
+          Só mais uma coisa
+          <span>→</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="screen" data-step="6">
+      <div class="card final-card">
+        <p class="eyebrow">não precisa responder com pressa</p>
+        <h2>Eu só queria ser sincero com você.</h2>
+        <p class="lead">
+           Eu elaborei essa mensagem porque algumas pessoas despertam sentimentos que merecem ser ditos com carinho.
+        </p>
+        <p>Eu te amo muito, mais doque as estrelas, mais doque as nuvens</p>
+
+        <div class="final-message">
+          <span>♥</span>
+          <p>Se quiser me contar o que sentiu lendo isso, eu vou gostar de saber.</p>
+        </div>
+
+        <a class="btn whatsapp" id="whatsappBtn" href="#">
+          Enviar minha resposta 💌
+          <span>↗</span>
+        </a>
+
+        <button class="text-btn" id="restartBtn" type="button">ver de novo</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="hearts" id="hearts" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
